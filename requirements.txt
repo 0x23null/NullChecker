@@ -1,0 +1,5 @@
+seleniumbase
+requests
+urllib3
+rich
+colorama
